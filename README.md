@@ -1,4 +1,4 @@
-# Poems New Industrial Revolution - LLM
+# Poems For The New Industrial Revolution - LLM
 Collection of poems regarding new industrial revolution of 21st century
 
 I collect the poems for Critical AI advancement.
