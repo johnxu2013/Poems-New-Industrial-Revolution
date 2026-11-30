@@ -1,4 +1,4 @@
-# A Sonnet for DeepSeek-R1
+# A Sonnet for DeepSeek
 *Upon Reading "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"*
 
 From DeepSeek's base, a model did arise,\
