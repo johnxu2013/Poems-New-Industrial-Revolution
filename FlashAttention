@@ -1,0 +1,19 @@
+# Sonnet FlashAttention
+
+When long sequences swell and words do grow,  
+The transformer’s thought must reach beyond its base;  
+It seeks the distant context it did not know,  
+Yet memory reads and writes with heavy pace.
+
+The dot product demands a mighty cost,  
+But FlashAttention recomputes with grace;  
+It saves the slow device from being lost,  
+And keeps the exact path in every place.
+
+It recomputes the softmax state with care,  
+And stores but linear facts, not quadratic dread;  
+Exact attention runs with swift and fair,  
+And longer context blooms when old thoughts fled.
+
+From BERT’s speed to deep and daring flight,  
+The mind now scales the long and boundless height.
