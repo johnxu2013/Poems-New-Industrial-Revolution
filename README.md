@@ -11,4 +11,4 @@ I collect the poems for Critical AI advancement.
 6. LORA
 7. DPO
 8. FlashAttention
-9. 
+9. RoFormer
