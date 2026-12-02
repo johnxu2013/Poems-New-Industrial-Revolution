@@ -12,3 +12,4 @@ I collect the poems for Critical AI advancement.
 7. DPO
 8. FlashAttention
 9. RoFormer
+10. Chain-of-Thought Prompting Elicits Reasoning
