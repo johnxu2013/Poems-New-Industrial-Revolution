@@ -1,6 +1,6 @@
 # Sonnet: “LoRA”
 
-When giant models, crowned with countless weight, \ 
+When giant models, crowned with countless weight,\ 
 Would learn a task and all their powers drain,  \
 Full fine-tuning must bear too huge a freight,  \
 And every copy makes the storage strain.  
