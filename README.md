@@ -8,3 +8,7 @@ I collect the poems for Critical AI advancement.
 3. DeepSeek R1
 4. Mixture of Experts
 5. Distilling the Knowledge in a Neural Network
+6. LORA
+7. DPO
+8. FlashAttention
+9. 
